@@ -28,10 +28,13 @@ hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd(browser))
 -- Ferdium
 hl.bind("SUPER + M", function()
   hl.dispatch(hl.dsp.focus({ workspace = 3 }))
-  hl.dispatch(hl.dsp.exec_cmd("ferdium"))
+  hl.dispatch(hl.dsp.exec_cmd(
+  "ferdium --disable-features=WebRtcAllowInputVolumeAdjustment --disable-audio-input-processing &"))
 end)
-hl.bind("SUPER + CTRL + M", hl.dsp.exec_cmd("ferdium"))
-hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("ferdium"))
+hl.bind("SUPER + CTRL + M",
+  hl.dsp.exec_cmd("ferdium --disable-features=WebRtcAllowInputVolumeAdjustment --disable-audio-input-processing &"))
+hl.bind("SUPER + SHIFT + M",
+  hl.dsp.exec_cmd("ferdium --disable-features=WebRtcAllowInputVolumeAdjustment --disable-audio-input-processing &"))
 
 -- Environment management
 hl.bind("SUPER + E", hl.dsp.exec_cmd(fileManager))
