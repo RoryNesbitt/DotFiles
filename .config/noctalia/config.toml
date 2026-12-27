@@ -1,0 +1,46 @@
+# Noctalia v5 config. (Old v4 settings.json is kept in the same folder but ignored by v5.)
+
+# Flush, full-width top bar on every monitor
+[bar]
+order = ["default"]
+
+[bar.default]
+position     = "top"
+thickness    = 34
+margin_ends  = 0
+margin_edge  = 0
+radius       = 12
+concave_edge_corners = true
+start  = ["launcher", "workspaces", "active_window"]
+center = ["clock"]
+end    = ["tray", "network", "bluetooth", "volume", "brightness", "battery", "notifications", "control-center", "session"]
+
+[wallpaper]
+directory = "/home/rory/Documents/wallpapers"
+
+[wallpaper.automation]
+enabled = true
+order = "random"
+recursive = true
+interval_seconds = 2592000
+
+[wallpaper.monitor.HDMI-A-1]
+enabled = false
+
+[wallpaper.monitor.HDMI-A-2]
+enabled = false
+
+[theme]
+source = "wallpaper"
+wallpaper_scheme = "m3-rainbow"
+pure_black_dark = true
+
+[shell]
+button_borders = false
+input_borders = false
+
+[shell.screen_corners]
+enabled = true
+
+[theme.templates]
+builtin_ids = [ "hyprland" ]
