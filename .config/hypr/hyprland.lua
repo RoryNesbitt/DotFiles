@@ -7,3 +7,6 @@ require "land.monitor"
 require "land.style"
 require "land.workspaces"
 require "land.noctalia"
+
+-- For Noctalia Color templates
+require("noctalia").apply_theme()
