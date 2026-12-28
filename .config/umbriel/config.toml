@@ -259,6 +259,7 @@ natural_scroll = false
 "Alt+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }
 "Alt+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold reverse", repeat = false }
 "Mod+Shift+R" = { action = "spawn killall noctalia; noctalia --daemon", repeat = false }
+"Mod+B" = { action = "spawn noctalia msg wallpaper-random", repeat = false }
 
 # --- Screenshots --------------------------------------------------------------
 "Print" = { action = "spawn noctalia msg screenshot-region --copy-to-clipboard --no-save-to-file --no-annotate", repeat = false }
