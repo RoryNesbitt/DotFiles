@@ -246,7 +246,9 @@ natural_scroll = false
 "Mod+Shift+M" = { action = "spawn ferdium --disable-features=WebRtcAllowInputVolumeAdjustment --disable-audio-input-processing &", repeat = false }
 "Mod+E" = { action = "spawn thunar", repeat = false }
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+C" = { action = "window-close", repeat = false }
+"Mod+C" = { action = "spawn umbriel msg workspace-switch ; umbriel msg spawn 'claude-desktop'", repeat = false }
+"Mod+Ctrl+C" = { action = "spawn claude-desktop", repeat = false }
+"Mod+Shift+C" = { action = "spawn claude-desktop", repeat = false }
 "Mod+Shift+E" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
@@ -260,6 +262,7 @@ natural_scroll = false
 "Alt+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold reverse", repeat = false }
 "Mod+Shift+R" = { action = "spawn killall noctalia; noctalia --daemon", repeat = false }
 "Mod+B" = { action = "spawn noctalia msg wallpaper-random", repeat = false }
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
 
 # --- Screenshots --------------------------------------------------------------
 "Print" = { action = "spawn noctalia msg screenshot-region --copy-to-clipboard --no-save-to-file --no-annotate", repeat = false }
